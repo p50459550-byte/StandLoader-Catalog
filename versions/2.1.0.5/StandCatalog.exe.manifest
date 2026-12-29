@@ -1,0 +1,56 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<asmv1:assembly xsi:schemaLocation="urn:schemas-microsoft-com:asm.v1 assembly.adaptive.xsd" manifestVersion="1.0" xmlns:asmv1="urn:schemas-microsoft-com:asm.v1" xmlns="urn:schemas-microsoft-com:asm.v2" xmlns:asmv2="urn:schemas-microsoft-com:asm.v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:co.v1="urn:schemas-microsoft-com:clickonce.v1" xmlns:asmv3="urn:schemas-microsoft-com:asm.v3" xmlns:dsig="http://www.w3.org/2000/09/xmldsig#" xmlns:co.v2="urn:schemas-microsoft-com:clickonce.v2">
+  <asmv1:assemblyIdentity name="StandCatalog.exe" version="2.1.0.5" publicKeyToken="0cc8574c8b7e6b7e" language="neutral" processorArchitecture="msil" type="win32" />
+  <application />
+  <entryPoint>
+    <assemblyIdentity name="StandCatalog" version="2.1.0.5" language="neutral" processorArchitecture="msil" />
+    <commandLine file="StandCatalog.exe" parameters="" />
+  </entryPoint>
+  <trustInfo>
+    <security>
+      <applicationRequestMinimum>
+        <PermissionSet ID="Custom" SameSite="site" Unrestricted="true" />
+        <defaultAssemblyRequest permissionSetReference="Custom" />
+      </applicationRequestMinimum>
+      <requestedPrivileges xmlns="urn:schemas-microsoft-com:asm.v3">
+        <!--
+          Параметры манифеста UAC
+          При необходимости изменить уровень управления учетными записями Windows замените 
+          узел requestedExecutionLevel одним из следующих значений.
+
+        <requestedExecutionLevel  level="asInvoker" uiAccess="false" />
+        <requestedExecutionLevel  level="requireAdministrator" uiAccess="false" />
+        <requestedExecutionLevel  level="highestAvailable" uiAccess="false" />
+
+        Если вы хотите использовать виртуализацию файлов и реестра для обратной
+             совместимости, удалите узел requestedExecutionLevel.
+    -->
+        <requestedExecutionLevel level="asInvoker" uiAccess="false" />
+      </requestedPrivileges>
+    </security>
+  </trustInfo>
+  <dependency>
+    <dependentOS>
+      <osVersionInfo>
+        <os majorVersion="4" minorVersion="10" buildNumber="0" servicePackMajor="0" />
+      </osVersionInfo>
+    </dependentOS>
+  </dependency>
+  <dependency>
+    <dependentAssembly dependencyType="preRequisite" allowDelayedBinding="true">
+      <assemblyIdentity name="Microsoft.Windows.CommonLanguageRuntime" version="4.0.30319.0" />
+    </dependentAssembly>
+  </dependency>
+  <dependency>
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="StandCatalog.exe" size="10057216">
+      <assemblyIdentity name="StandCatalog" version="2.1.0.5" language="neutral" processorArchitecture="msil" />
+      <hash>
+        <dsig:Transforms>
+          <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+        </dsig:Transforms>
+        <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+        <dsig:DigestValue>HhWlFnrGZPjvOqCjjj6TwuU+dxXD9D8H/Fhssiaopmk=</dsig:DigestValue>
+      </hash>
+    </dependentAssembly>
+  </dependency>
+<publisherIdentity name="CN=StandLoader Studio" issuerKeyHash="5269c27355df6f7a1f7f77a7a80ea48add204ba8" /><Signature Id="StrongNameSignature" xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha256" /><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" /><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" /><DigestValue>cs+Qvf1hE3wZUjLKvSi+tVgywfYR6x9efxn6agebvLc=</DigestValue></Reference></SignedInfo><SignatureValue>kNowyrJwIJ5iw2GlTXXUzvoRgy0bW0pGhG4ZanXFhtiQg/N8NWmXtW8GjWCgFLZx+vcDcxJaQpvxaNzaPdSQpToVQmBoRrY7tRmNPU0pLbnsSUn6sXy1le5Y6ftfl4RdrOar2DlBMuZmKn3MsSMWTM2sS7xhIRfLLc14a3oYW3lo23llmUBJgPtuAD0ptCKyuqjQSGbtGT/27+Sd0mWzTR6OL6sSTv0PH+vC6qTRn5eiDD9j3raaGdkBpCPR9SGzsitowkykoja6tSZ6Pw+6cmEP5A/YDICULMDdAOAb9VhSKPghlLfEdi/vK+oS51HzL10LP6cXm6qrCMZ79yaD38wyB6L1Vr15gWf/ovN+PYdWCbeCk8iAmyO3FUFYt0IHQrSxfA9YpYufluxTRkdOL8NH56q51VAn7OFQ5c+E30ci3YrG1O76AfqbX+ApLLC4eRcRb71BAG4kUaHkEIthNP18tGQz7WgRseZAzcqnN1sNmRKc1LySICDe8GKP9kNG</SignatureValue><KeyInfo Id="StrongNameKeyInfo"><KeyValue><RSAKeyValue><Modulus>zyltY0w5qfBaZ2BXYszTSFfbc2a17TEGNULAuf3/fcyGHjhVNNAlSrZz2AomPp8mPpBgXwj/4dQuwrkMxfxDKcGrb5JoWPWBur4OqMcUaCqjSd5bzB9FTHIqt/ruRNxk9c4fgBMsk0cxTjziyvha7xzVHikou9LTPDwziPXzYgkJ24HaKIjv0qKNb6IuPIf/PqBg6P46o6CdcjE+tOu7CMq3xoQaSB0GKFj4Ews1L2IaaSixvZ7gsGaYsi/t7utibPCxs0kYy00b7F+qFeh7izQfMOs36lLuwzeQ3Mh1rjj1C1bELM2PYQGkg8Ch3ayZaevoM1R+HeF2cJn8Ep99Uaa82kSnjrDcpLqL4qjpteVdwYtcR2q1G5/a2rkaPmaMXoqxFuvHuGmcVqRTHkc1j2KFcenhgBUAiYlLOOvEwdt7V23eGVYlddA8+8qqAgtZXkc1Fg2fS50XFlzfMD3JhDTFQU0CPAAR4I+FY2hmLExMFoF98czKkhNawVQ94zLJ</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><msrel:RelData xmlns:msrel="http://schemas.microsoft.com/windows/rel/2005/reldata"><r:license xmlns:r="urn:mpeg:mpeg21:2003:01-REL-R-NS" xmlns:as="http://schemas.microsoft.com/windows/pki/2005/Authenticode"><r:grant><as:ManifestInformation Hash="b7bc9b076afa197f5e1feb11f6c13258b5be28bdca3252197c1361fdbd90cf72" Description="" Url=""><as:assemblyIdentity name="StandCatalog.exe" version="2.1.0.5" publicKeyToken="0cc8574c8b7e6b7e" language="neutral" processorArchitecture="msil" type="win32" /></as:ManifestInformation><as:SignedBy /><as:AuthenticodePublisher><as:X509SubjectName>CN=StandLoader Studio</as:X509SubjectName></as:AuthenticodePublisher></r:grant><r:issuer><Signature Id="AuthenticodeSignature" xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha256" /><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" /><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" /><DigestValue>F3xNsGDDY+zJUXcnsDOE6GBhZix18V32Zexqoox8k9o=</DigestValue></Reference></SignedInfo><SignatureValue>Tbr/erdzaFdUj3fbhXiz0u1M3B66uNh5GmhJqvJlKBFY98vIbM39Xy7f9PLplNKwEAQvBQ4GQ6LGRWgjkkzLw2YP1UDwo34GsshYILprVN60oUvBBMC0uLfyvjZWin2/UFcdgD1Cb1IjniYpD8iwkhOPExOIkSlJi4WQ2kHEzyKiXjrpkNOdB1My5hUviFN9jarIaOQrKmWDqebysgFuvRUgxZn+Xro1ToAexxF6pP8/Q944WYoYWlsO/x7RDOVIPrgV5ZOpOj4LOKdCEFY3WRYi4k0F/5lSIL1zViem8J0AZMJL9Xe5nAbR7t3BPz/DIhOBKpRpYAV0sXkzj0zoUS6sJlL2WZ7yfSxb9CmdkuKLtVyNju7u/YAAv5SB3I47r7ph9NDwPlhXFaZWxBoFMC8Xr98X7niLmYicWuTJw5SzFYYzr79a55ApE4TfytAxs7aPu94sUnBOEJYxuyIn5+c10Le7XHKqi5RCEqXNnNEXVbImXr+D1aUk3+STX3PB</SignatureValue><KeyInfo><KeyValue><RSAKeyValue><Modulus>zyltY0w5qfBaZ2BXYszTSFfbc2a17TEGNULAuf3/fcyGHjhVNNAlSrZz2AomPp8mPpBgXwj/4dQuwrkMxfxDKcGrb5JoWPWBur4OqMcUaCqjSd5bzB9FTHIqt/ruRNxk9c4fgBMsk0cxTjziyvha7xzVHikou9LTPDwziPXzYgkJ24HaKIjv0qKNb6IuPIf/PqBg6P46o6CdcjE+tOu7CMq3xoQaSB0GKFj4Ews1L2IaaSixvZ7gsGaYsi/t7utibPCxs0kYy00b7F+qFeh7izQfMOs36lLuwzeQ3Mh1rjj1C1bELM2PYQGkg8Ch3ayZaevoM1R+HeF2cJn8Ep99Uaa82kSnjrDcpLqL4qjpteVdwYtcR2q1G5/a2rkaPmaMXoqxFuvHuGmcVqRTHkc1j2KFcenhgBUAiYlLOOvEwdt7V23eGVYlddA8+8qqAgtZXkc1Fg2fS50XFlzfMD3JhDTFQU0CPAAR4I+FY2hmLExMFoF98czKkhNawVQ94zLJ</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><X509Data><X509Certificate>MIIECjCCAnKgAwIBAgIQLGdIC5i1+YdC/GiiyfhPFzANBgkqhkiG9w0BAQsFADAdMRswGQYDVQQDDBJTdGFuZExvYWRlciBTdHVkaW8wHhcNMjYxMjI4MTYzMzMzWhcNMzExMjI4MTY0MzI4WjAdMRswGQYDVQQDDBJTdGFuZExvYWRlciBTdHVkaW8wggGiMA0GCSqGSIb3DQEBAQUAA4IBjwAwggGKAoIBgQDPKW1jTDmp8FpnYFdizNNIV9tzZrXtMQY1QsC5/f99zIYeOFU00CVKtnPYCiY+nyY+kGBfCP/h1C7CuQzF/EMpwatvkmhY9YG6vg6oxxRoKqNJ3lvMH0VMciq3+u5E3GT1zh+AEyyTRzFOPOLK+FrvHNUeKSi70tM8PDOI9fNiCQnbgdooiO/Soo1voi48h/8+oGDo/jqjoJ1yMT6067sIyrfGhBpIHQYoWPgTCzUvYhppKLG9nuCwZpiyL+3u62Js8LGzSRjLTRvsX6oV6HuLNB8w6zfqUu7DN5DcyHWuOPULVsQszY9hAaSDwKHdrJlp6+gzVH4d4XZwmfwSn31RprzaRKeOsNykuoviqOm15V3Bi1xHarUbn9rauRo+ZoxeirEW68e4aZxWpFMeRzWPYoVx6eGAFQCJiUs468TB23tXbd4ZViV10Dz7yqoCC1leRzUWDZ9LnRcWXN8wPcmENMVBTQI8ABHgj4VjaGYsTEwWgX3xzMqSE1rBVD3jMskCAwEAAaNGMEQwDgYDVR0PAQH/BAQDAgeAMBMGA1UdJQQMMAoGCCsGAQUFBwMDMB0GA1UdDgQWBBRSacJzVd9veh9/d6eoDqSK3SBLqDANBgkqhkiG9w0BAQsFAAOCAYEARXPmiCfK2v5QOlgIu/5Opm9esTaz8S9FrfArU6RCFWZ94aWpWgLCqwfraD4SdQ+nWvscwctm5rEM6PBNsfasRQHp4mLn4HhqJ6+niIo6Dlcyrh2OHGsSUbFInD3c6cE1iNsiGau9/IZLwCaMDJYUZGGR1mMtWbkEv978d30Ive4zhanT1iRY5eKLnrmDbykNRCqfkROdlveLyQGUE8A8hM2nueYzYQTAFoLvImQ8fPchiW1IpVkmk+9d/MUaBIpkHK5mUUDPMOGGwwBfO2Xv2p+ebCtgT2qRLYp2jOvKfyoxBkOQz2lkyU7R+0N8axv+AdmGODZJtRyOWJrkZOWT7JmhrqmHqw2Rhx49nu8knE3A33PA8IzBKKQo6+ABNcb6Wr2UyUPAGcNbhyBwD61LHpBabTtoAlt6HkL6ZaybuREXMqhjDtSGQhiz7Tf/ggVlD2ApIbJtN/9MNBNBIZX0ZT6cAuycSPboBudfFYBaX1UybdLbOjEa8bLq40mTCThx</X509Certificate></X509Data></KeyInfo></Signature></r:issuer></r:license></msrel:RelData></KeyInfo></Signature></asmv1:assembly>
